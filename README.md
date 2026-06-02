@@ -9,4 +9,4 @@ A Full-Stack Developer who loves building scalable systems and exploring modern 
 </p>
 ---
 
-⭐️ From [Niroth](https://github.com/niroth)
+⭐️ From [Niroth](https://github.com/PhatNiroth)
